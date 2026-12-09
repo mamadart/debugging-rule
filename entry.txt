@@ -1,0 +1,1 @@
+If the bug only shows up sometimes, stop guessing and shrink the input until it fails every single time — a bug you can summon on demand is a bug already half fixed.
